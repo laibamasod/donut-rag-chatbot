@@ -1,0 +1,8 @@
+langchain-pymupdf4llm
+langchain-text-splitters
+unstructured
+chromadb
+langchain-community
+langchain-ollama
+langchain-classic
+langchain-core
